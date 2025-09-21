@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "PmO1iiYHDE7w7XK3ZVPNvbZGbK05Rbz8CnbxPdH/RlL93LuNSP4FFV9T6SAfaxGKzQw7FwsoaUDreLeJfvEgyA==",
+  "success": true,
+  "projectFilePath": "/media/akshay-aparaj/MyHDD/dotnet/MyWebApiApp/MyWebApiApp.csproj",
+  "expectedPackageFiles": [
+    "/home/akshay-aparaj/.nuget/packages/microsoft.aspnetcore.openapi/8.0.19/microsoft.aspnetcore.openapi.8.0.19.nupkg.sha512",
+    "/home/akshay-aparaj/.nuget/packages/microsoft.extensions.apidescription.server/6.0.5/microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "/home/akshay-aparaj/.nuget/packages/microsoft.openapi/1.6.14/microsoft.openapi.1.6.14.nupkg.sha512",
+    "/home/akshay-aparaj/.nuget/packages/swashbuckle.aspnetcore/6.6.2/swashbuckle.aspnetcore.6.6.2.nupkg.sha512",
+    "/home/akshay-aparaj/.nuget/packages/swashbuckle.aspnetcore.swagger/6.6.2/swashbuckle.aspnetcore.swagger.6.6.2.nupkg.sha512",
+    "/home/akshay-aparaj/.nuget/packages/swashbuckle.aspnetcore.swaggergen/6.6.2/swashbuckle.aspnetcore.swaggergen.6.6.2.nupkg.sha512",
+    "/home/akshay-aparaj/.nuget/packages/swashbuckle.aspnetcore.swaggerui/6.6.2/swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512"
+  ],
+  "logs": []
+}
